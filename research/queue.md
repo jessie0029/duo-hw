@@ -195,11 +195,11 @@ Work top to bottom, 3–5 items per run. Tick when done; note "(no archive found
 - [x] Wiener Jeunesse Orchester, Theater an der Wien — possible two-piano concerto programme (wien.info not fetchable); check — 13 Nov 2026 run: two-piano concerto was Gugg/Poulenc at Musikverein 20 Sep 2026 (added); wien.info still not fetchable
 - [x] Wang Piano Duo (Susan & Sarah Wang, Schwerin twins) — wang-piano-duo.psv: 14 European dates 2015–2019 from wangpianoduo.com events archive
 - [ ] Klavierduo Festival Bad Herrenalb (International Piano Duo Festival/Competition, with Südwestdeutsches Kammerorchester Pforzheim) — check line-ups of past editions
-- [ ] Kyburgiade (Kyburg, CH) — booked Wang Piano Duo 2019; check other years for duos
+- [x] Kyburgiade (Kyburg, CH) — booked Wang Piano Duo 2019; check other years for duos — 29 Nov 2026 run: kyburgiade.ch and Wayback not fetchable; Ariadita Duo (Haering & Statovci) 6 Aug 2018 found via szenik.eu + duo archive (ariadita.psv); other years unchecked
 - [ ] Çağla Gürsoy & Grigory Gruzman (Weimar) — Dotter-Konzert Darmstadt 14 Mar 2027 added; look for further four-hand dates
-- [ ] London Piano Festival (Kings Place; founded by Katya Apekisheva & Charles Owen, who open it as a duo) — check all editions for duo concerts with exact dates
+- [x] London Piano Festival (Kings Place; founded by Katya Apekisheva & Charles Owen, who open it as a duo) — check all editions for duo concerts with exact dates — 29 Nov 2026 run: london-piano-festival.psv: 53 duo pairings 2016–2026 from Kings Place pages + reviews; 2026 Mozart Gala pairings not stated; superseded undated 2018-10 line removed from news-2026-11.psv
 - [ ] Denzlingen Kultur- und Bürgerhaus "Klavierabend zu vier Händen" 15 Nov 2026 (regioactive not fetchable; Denzlinger Kulturkreis?) — identify duo
-- [ ] Klavierduo Ani & Nia Sulkhanishvili (ARD-Musikwettbewerb) — find duo site / concert list
+- [ ] Klavierduo Ani & Nia Sulkhanishvili (ARD-Musikwettbewerb) — find duo site / concert list — 29 Nov 2026 run: Konzertring Aalen 5 Jun 2019 added
 - [ ] Faccini Piano Duo (Elia & Betsabea Faccini, Italy) — Alba 8 Nov 2026, Florence Suoni Riflessi 2024, Bologna MIA 2023, Lovere 2022 (faccini.psv); no duo site found
 - [ ] Dúo del Valle (Víctor & Luis del Valle, Spain) — 2026 agenda added (del-valle.psv); year pages duodelvalle.com/en/agenda.php?y=2010…2025 return the current year when fetched from the cloud — try the /es/ version or Wayback snapshots
 - [x] Klavierduo Séverine Kim & Knut Hanssen (Germany) — 11 Nov 2026: 33 duo concerts 2020–2026 from knut-hanssen.de/konzerte-termine added to kim-hanssen.psv (Wienhausen 6 Nov 2026, Gifhorn, Celle, Bad Homburger Schlosskonzerte, Blüthner Meister-Konzerte, Euregio Musikfestival, Chopin-Gesellschaft Hannover, Mozart-Gesellschaft Wiesbaden, Konzertgesellschaft Gevelsberg …)
@@ -214,7 +214,7 @@ Work top to bottom, 3–5 items per run. Tick when done; note "(no archive found
 - [ ] Scilla Aprea & Marina Vivo (Naples four-hands duo; Associazione Giuseppe Martucci, Enrico Volpe) — Capri 9 Oct + Piedimonte Matese 13 Nov 2026 added; no duo site found
 - [ ] Associazione Giuseppe Martucci (Campania; Capri Quisisana + Piedimonte Matese season) — check other seasons for piano duos
 - [ ] K&K Klavierduo (Kanon & Kotone Yokoyama, Stuttgart; KNS Classical) — Freiberg am Neckar 18 Nov 2026 added; Galeriekonzert Kornwestheim 14 Mar 2027 (regioactive not fetchable); Witzhelden Wilms concert, Stuttgart Lions Club — find dates — 27 Nov 2026 run: Kornwestheim 14 Mar 2027 added (mvp.de)
-- [ ] Duo Four Te (Weltklassik am Klavier four-hands duo, "Twilight" programme) — Meerbusch-Lank + Bad Dürrheim 2027 added; members unknown; more Weltklassik dates likely
+- [ ] Duo Four Te (Weltklassik am Klavier four-hands duo, "Twilight" programme) — Meerbusch-Lank + Bad Dürrheim 2027 added; members unknown; more Weltklassik dates likely — 29 Nov 2026 run: members Eva-Maria Weinreich & Tomohito Nakaishi (Cap Ferret bio); Ahrenshoop 6 Dec 2025 + Altena 21 Mar 2027 added; duofourte.com not fetchable
 - [ ] Lehnert family pianists (Agnes, Babett, Marie & Florentine Lehnert; "Duo Lehnert") — C. Bechstein Centrum Leipzig 26 Sep 2026 two-piano programme (Mozart, Chopin concertos in two-piano version); line-up per piece unclear — identify the duo
 - [ ] Gulnora Alimova & Ricardo Áli Álvarez Acuña (Mannheim) — Musikhochschule Mannheim matinee 22 Nov 2026 added; check muho-mannheim.de calendar for further Klavierduo concerts
 - [ ] Keiko Kawabata & Ryosuke Yanase (Duo K & R, HMT Rostock) — Steingraeber Bayreuth 2019 added; find duo site
@@ -263,13 +263,20 @@ Work top to bottom, 3–5 items per run. Tick when done; note "(no archive found
 - [ ] Duo Four Te (Weinreich & Nakaishi) — Weltklassik regular; find duo site / further dates
 - [ ] Duo >con emozione< — Weihnachtskonzert Schloss Schönhausen Berlin 26 Dec 2026 (SPSG); instrumentation not stated — check
 - [ ] Sunmuk Kim & Isabella Kania (piano duo) — St. Moritz Meier Concert Hall 22 Dec 2026 added; find duo site / further dates
-- [ ] Konzertring Aalen (Stadthalle Aalen) — Walachowski 22 Jan 2027; check other seasons for piano duos
+- [x] Konzertring Aalen (Stadthalle Aalen) — Walachowski 22 Jan 2027; check other seasons for piano duos — 29 Nov 2026 run: season PDFs 2017/18–2025/26 read: only duo Sulkhanishvili 5 Jun 2019 (konzertring-aalen.psv); 2024/25 PDF missing, pre-2017 archive not online
 - [ ] Galeriekonzerte Kornwestheim — K&K Klavierduo 14 Mar 2027; check other seasons for duos
-- [ ] Seetal Classics (Seon, CH) and Baselbieter Konzerte (Liestal, CH) — booked Huangci & Volodin; check archives for other duos
-- [ ] Chopin-Gesellschaft Taunus (Oberursel) — booked Huangci & Volodin 2025; check past Termine pages for duos
+- [ ] Seetal Classics (Seon, CH) and Baselbieter Konzerte (Liestal, CH) — booked Huangci & Volodin; check archives for other duos — 29 Nov 2026 run: seetalclassics.ch and baselbieter-konzerte.ch not fetchable from cloud; 442hz.com Seon listings show no duo; Liestal lead: Irina Georgieva & Irena Gulzarova (Dvořák Slavonic Dances, basel.com, undated)
+- [x] Chopin-Gesellschaft Taunus (Oberursel) — booked Huangci & Volodin 2025; check past Termine pages for duos — 29 Nov 2026 run: Termine 2020–2026 read: only duo is Huangci & Volodin 2025 (already listed); pre-2020 pages return server errors
 - [ ] Yaara Tal & Andreas Groethuysen — Kölner Kammerorchester / Christoph Poppen, Kölner Philharmonie 23 May 2027, K. 365 (Bachtrack listing, detail page not fetchable) — confirm
 - [ ] Nordwestdeutsche Philharmonie / Frank Beermann, Hamm 3 Jul 2027, Mozart K. 365 — soloists not named (Bachtrack) — identify
 - [ ] Klavierduo Sequi & Hofer (Landesmusikschule Wels, AT) — find dates
 - [ ] Kolesnikov & Tsoy (piano duo) — check for European dates
 - [ ] Claire Huangci & Cristina Gomez Godoy — duo recital Berlin 15 Sep 2015 (clairehuangci.com, venue not given) — confirm
 - [ ] Festival archives with Bax & Chung duo appearances: Incontri in Terra di Siena (La Foce), Schloss Elmau, Lübecker Kammermusikfest, Torroella de Montgrí, Pau Casals — check for other piano duos
+- [x] Ariadita Duo (Ariane Haering & Ardita Statovci, four hands/two pianos, Salzburg/Vienna) — 29 Nov 2026: 32 concerts 2015–2021 from arditastatovci.com/en_concerts_ardita.php (ariadita.psv): Diabelli Sommer Mattsee, Musiktage Mondsee, Tiroler Festspiele Erl, Jeunesse Schwaz, Mendelssohn Festival Hamburg, Kammermusikfest Oberlausitz, Musiksommer Bad Schallerbach, Les Jardins Musicaux
+- [ ] Piano Duo Chipak-Kushnir (Olha Chipak & Oleksiy Kushnir, Lviv/Germany; GENUIN) — Ahrenshoop 11 Jul 2026 added; duo site chipak-kushnir.de — check concert archive
+- [ ] Alte Weberei Ahrenshoop (Darß, MV) — books piano duos (Chipak-Kushnir 2026, Duo Four Te 2025); check event archive
+- [ ] Arithmeum Bonn "concerto discreto" series — Klavierduo Stenzl 22 Oct 2018 (archive page 3); archive pages 1, 2, 4, 5 not fetchable — check for other duos
+- [ ] Diabelli Sommer Mattsee (Salzburg) — Ariadita 2015/2017/2018/2019; check other years for piano duos
+- [ ] Irina Georgieva & Irena Gulzarova (piano duo, Basel region) — Stadtkirche Liestal (basel.com, undated); find dates
+- [ ] London Piano Festival pairings to follow up: Susan Tomes & Tim Horton, Ilya Itin & Lisa Smirnova, James Kreiling & Janneke Brits (two-piano Firebird, family concerts 2020/2025); Apekisheva & Owen Winter Festival Inner Temple 1 Dec 2025 (bachtrack, not fetchable)
