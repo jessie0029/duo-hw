@@ -1,5 +1,5 @@
 #duo=Dúo del Valle (Víctor & Luis del Valle)
-#note=Duo agenda has year pages 2010–2026 (agenda.php?y=YYYY) but they return the current year when fetched from the cloud; only 2026 listed. Solo/chamber dates of Luis del Valle skipped.
+#note=Year pages 2010–2025 read on 3 Dec 2026 via the www. host (duo concerts only; mixed chamber music with violin/cello, masterclasses and recordings skipped). Solo/chamber dates of Luis del Valle skipped.
 #source=https://duodelvalle.com/en/agenda.php
 2026-02-12|Auditorio Nacional de Música|Madrid|ES||||Escuela Superior de Música Reina Sofía (Maestros de la ESMRS)|Gubaidulina; Corigliano; Bartók
 2026-03-07|Palacio Euskalduna|Bilbao|ES|||Festival Musika-Música||Gubaidulina; Corigliano; Ligeti; Gershwin; Ravel
@@ -8,3 +8,136 @@
 2026-06-19|Sala Fundación Unicaja María Cristina|Málaga|ES|||III Concurso Internacional de Piano Ciudad de Málaga (opening gala)||Poulenc; Ligeti; Milhaud; Ravel
 2026-11-24|Real Casino de Santa Cruz de Tenerife|Santa Cruz de Tenerife|ES||||Falla 150th anniversary|Falla; Debussy; Ravel
 2026-11-25|Espacio Cultural CajaCanarias|Santa Cruz de La Palma|ES||||Fundación CajaCanarias (Falla 150th anniversary)|Falla; Debussy; Ravel
+#source=https://www.duodelvalle.com/en/agenda.php?y=2010
+2010-01-19|Juan March Foundation|Madrid|ES||||Fundación Juan March (Recitales para jóvenes)|Debussy: Lindaraja; Gershwin: An American in Paris; Ravel: Ma mère l'Oye; Milhaud: Scaramouche; Copland: Danzón Cubano; Stravinsky: Española and Napolitana; Montsalvatge: Barcelona Blues
+2010-01-29|Teatro Cánovas|Málaga|ES|Orquesta Filarmónica de Málaga|Nacho de Paz||16th Series of Contemporary Music|Tomás Marco: Palacios de Al-Hambra
+2010-02-23|Gran Teatre del Liceu|Barcelona|ES|Freixenet Symphony Orchestra (ESMRS)|Péter Csaba|||Mozart: Concerto for two pianos K. 365
+2010-02-26|Auditorio Nacional de Música|Madrid|ES|Freixenet Symphony Orchestra (ESMRS)|Péter Csaba||Universidad Politécnica de Madrid concert series|Mozart: Concerto for two pianos K. 365
+2010-03-03|Beethovensaal|Hannover|DE|Freixenet Symphony Orchestra (ESMRS)|Péter Csaba|||Mozart: Concerto for two pianos K. 365
+2010-03-12|Opera i Filharmonia Podlaska|Białystok|PL|Orchestra of Opera i Filharmonia Podlaska|Bogdan Olędzki|||Poulenc: Concerto for two pianos
+2010-03-21|Château de Morval|Silly|BE|||Printemps musical de Silly||Mozart: Sonata K. 521; Bizet: Jeux d'enfants op. 22
+2010-04-06|Juan March Foundation|Madrid|ES||||Fundación Juan March (Recitales para jóvenes)|Debussy: Lindaraja; Gershwin: An American in Paris; Ravel: Ma mère l'Oye; Milhaud: Scaramouche; Copland: Danzón Cubano; Stravinsky: Española and Napolitana; Montsalvatge: Barcelona Blues
+2010-04-16|Auditorio Sony|Madrid|ES||||IIMCM chamber music series|Beethoven: Symphony No. 5 (arr. Ulrich, two pianos)
+2010-04-26|Teatro de la Maestranza, Sala de Cámara|Sevilla|ES||||Sinfonías para dos pianos series|Beethoven: Symphony No. 5 (arr. Ulrich, two pianos); Mozart: Sonata K. 521; Ravel: La Valse
+2010-05-28|Auditorio Sony|Madrid|ES||||IIMCM chamber music series|Schubert: Fantasie D 940
+2010-06-16|Auditorio de Galicia|Santiago de Compostela|ES|Real Filharmonía de Galicia|Maximino Zumalave|||Arriola: Concert Divertimento for two pianos and orchestra
+2010-07-03|Villa Jardín|Menorca|ES||||FIDAH Foundation|Beethoven: Symphony No. 5 (arr. Ulrich, two pianos); Schubert: Fantasie D 940; Falla: Two Spanish Dances
+2010-07-10|Hôtel de Soubise|Paris|FR|||Festival Européen Jeunes Talents||Beethoven: Symphony No. 5 (arr. Ulrich, two pianos); Bertrán: A la memòria de Frederic Mompou; Schubert: Fantasie D 940; Falla: Two Spanish Dances
+2010-07-20|Anfiteatro de Rodalquilar|Almería|ES|||Clásicos en el Parque||Mozart: Sonata K. 521; Corigliano: Chiaroscuro; Schubert: Fantasie D 940; Ravel: La Valse
+2010-11-12|Conservatorio Superior de Música|Córdoba|ES|||Festival de Piano Rafael Orozco||Mozart: Sonata K. 521; Falla: Two Spanish Dances; Corigliano: Chiaroscuro; Gershwin: Fantasy on Porgy and Bess
+2010-11-21|Théâtre des Bouffes du Nord|Paris|FR||||Maestro & Friends (Dmitri Bashkirov)|Mozart: Sonata K. 521; Corigliano: Chiaroscuro; Falla: Two Spanish Dances
+#source=https://www.duodelvalle.com/en/agenda.php?y=2011
+2011-03-31|University Hall|Helsinki|FI|Helsinki Philharmonic Orchestra|Okko Kamu|||Poulenc: Concerto for two pianos
+2011-04-02|Pärnu Concert Hall|Pärnu|EE|Helsinki Philharmonic Orchestra|Okko Kamu|||Poulenc: Concerto for two pianos
+2011-04-03|Estonia Concert Hall|Tallinn|EE|Helsinki Philharmonic Orchestra|Okko Kamu|||Poulenc: Concerto for two pianos
+2011-04-09||Llíria|ES|||PerkuLliria (Festival de Percusión Ciudad de Llíria)||Bartók: Sonata for two pianos and percussion
+2011-04-14|Fatra House of Arts|Žilina|SK|||Central European Music Festival||Mozart: Sonata K. 521; Corigliano: Chiaroscuro; Falla: Two Spanish Dances
+2011-05-05|Teatro Monumental|Madrid|ES|Orquesta Sinfónica RTVE|Vasily Petrenko|||Bartók: Concerto for two pianos, percussion and orchestra
+2011-05-19|Auditorio de Galicia|Santiago de Compostela|ES|Orquesta Sinfónica del Principado de Asturias|Guillermo García-Calvo|||Poulenc: Concerto for two pianos
+2011-05-20|Auditorio Príncipe Felipe|Oviedo|ES|Orquesta Sinfónica del Principado de Asturias|Guillermo García-Calvo|||Poulenc: Concerto for two pianos
+2011-06-06|Teatros del Canal|Madrid|ES|||||Mozart: Sonata K. 448; Falla: Two Spanish Dances; Corigliano: Chiaroscuro; Gershwin: Fantasy on Porgy and Bess
+2011-06-07|Convento de los Terceros|Sevilla|ES||||Conciertos de Primavera|Mozart: Sonata K. 448; Falla: Two Spanish Dances; Corigliano: Chiaroscuro; Gershwin: Fantasy on Porgy and Bess
+2011-09-22|Madetoja Concert Hall|Oulu|FI|Oulu Symphony Orchestra|Juha Kangas|||Mozart: Concerto for two pianos K. 365
+2011-10-01|Fundación Juan March|Madrid|ES||||Fundación Juan March|Mozart: Sonata K. 381; Mozart: Sonata K. 448; Mozart: Sonata K. 358; Mozart: Sonata K. 521
+2011-11-19|Auditorio Nacional de Música|Madrid|ES||||Universidad Politécnica de Madrid concert series|Mozart: Sonata K. 381; Schubert: Fantasie D 940; Debussy: Lindaraja; Rachmaninoff: Suite No. 2 op. 17
+#source=https://www.duodelvalle.com/en/agenda.php?y=2012
+2012-02-08|Auditorio Sony (Escuela Reina Sofía)|Madrid|ES||||Escuela Superior de Música Reina Sofía (homage to Dmitri Bashkirov)|Ligeti: Five pieces for piano four hands; Debussy: Lindaraja; Milhaud: Scaramouche
+2012-03-13|Teatros del Canal|Madrid|ES||||Scherzo (Young Performers Program)|Mozart; Ravel; Ligeti; Gershwin
+2012-04-16|Conservatorio Marcos Redondo, Auditorio Manuel de Falla|Ciudad Real|ES|||||Mozart: Sonata K. 521; Ligeti: Five pieces for piano four hands; Debussy: Lindaraja; Gershwin: Fantasy on Porgy and Bess
+2012-05-16|Fundación Juan March|Madrid|ES||||Fundación Juan March|Mozart: Requiem (arr. piano duo); Schubert: Symphony No. 8 (arr. piano duo)
+2012-08-28||Entrecasteaux|FR|||Festival de Musique d'Entrecasteaux||Gershwin: Fantasy on Porgy and Bess; Bartók: Sonata for two pianos and percussion
+2012-10-26|Palacio de la Ópera|A Coruña|ES|Orquesta Sinfónica de Galicia|Guillermo García-Calvo|||Poulenc: Concerto for two pianos
+2012-10-29|Sala CAI|Zaragoza|ES||||Food Bank charity concert|Mozart; Ligeti; Bizet
+2012-11-12|Conservatoire (CNRR)|Nice|FR||||Les grands récitals de piano|Mozart: Sonata K. 521; Mozart: Requiem (arr. piano duo)
+#source=https://www.duodelvalle.com/en/agenda.php?y=2013
+2013-05-11|Auditorio Manuel de Falla|Granada|ES||||Premio Internacional de Poesía Federico García Lorca (award ceremony)|Falla: Two Spanish Dances; Gershwin: Fantasy on Porgy and Bess
+2013-06-27|Teatro Pérez Galdós|Las Palmas de Gran Canaria|ES|||||Schubert; Ligeti; Debussy; Poulenc; Gershwin
+2013-09-05||Santorini|GR|||Santorini International Music Festival||Schubert; Falla; Gouvy; Brahms
+2013-09-28|Teatro de la Maestranza|Sevilla|ES|||||"Dos pianos con pasión: Cartas desde Nueva York"
+2013-10-04|Auditorio Manuel de Falla|Granada|ES|||||"Dos pianos con pasión: Cartas desde Nueva York"
+2013-10-05|Auditorio de Roquetas de Mar|Roquetas de Mar|ES|||||"Dos pianos con pasión: Cartas desde Nueva York"
+2013-12-20|Teatro del Carmen|Vélez-Málaga|ES|||||Gouvy; Alkan; Bizet
+#source=https://www.duodelvalle.com/en/agenda.php?y=2014
+2014-01-25|Teatro Novagalicia|Vigo|ES|||||"Dos pianos con pasión: Cartas desde Nueva York"
+2014-02-01|Teatro Jofre|Ferrol|ES|||||"Dos pianos con pasión: Cartas desde Nueva York"
+2014-02-08|Atrium Viladecans|Viladecans|ES|||||"Dos pianos con pasión: Cartas desde Nueva York"
+2014-02-15|Palacio de Congresos|Granada|ES|||||"Fantasía sonora" (two pianos and percussion)
+2014-03-20|Auditorio de Galicia|Santiago de Compostela|ES|Real Filharmonía de Galicia|Antoni Ros Marbà|||Mozart: Concerto for two pianos K. 365
+2014-05-16|Gran Teatro Falla|Cádiz|ES|||||"Dos pianos con pasión: Cartas desde Nueva York"
+2014-05-20|Teatro de la Zarzuela|Madrid|ES|||||"Dos pianos con pasión: Cartas desde Nueva York"
+2014-05-24|Teatro Cervantes|Málaga|ES|||||"Dos pianos con pasión: Cartas desde Nueva York"
+2014-05-30|Teatro Auditorio del Revellín|Ceuta|ES|||||"Dos pianos con pasión: Cartas desde Nueva York"
+2014-05-31|Auditorio Hospital Real|Úbeda|ES|||||"Dos pianos con pasión: Cartas desde Nueva York"
+2014-06-06|Palacio de Congresos|La Línea de la Concepción|ES|||||"Dos pianos con pasión: Cartas desde Nueva York"
+2014-06-07|Auditorio Riberas del Guadaíra|Alcalá de Guadaíra|ES|||||"Dos pianos con pasión: Cartas desde Nueva York"
+2014-06-21|Teatro López de Ayala|Badajoz|ES|||||"Dos pianos con pasión: Cartas desde Nueva York"
+2014-07-14|Jardines de Sabatini|Madrid|ES|||||"Dos pianos con pasión: Cartas desde Nueva York"
+2014-09-13|Auditorio de La Luna Mora|Guaro|ES|||Festival de la Luna Mora||"Dos pianos con pasión: Cartas desde Nueva York"
+#source=https://www.duodelvalle.com/en/agenda.php?y=2015
+2015-10-19|Fundación Botín|Santander|ES||||Fundación Botín|Dukas; Debussy; Poulenc; Ravel; Gershwin
+2015-11-14|Auditorio Nacional de Música|Madrid|ES|||||"Impulse" CD presentation
+2015-11-27|Teatro del Carmen|Vélez-Málaga|ES|||||"Impulse" CD presentation
+#source=https://www.duodelvalle.com/en/agenda.php?y=2016
+2016-01-24|Auditorio Manuel de Falla|Granada|ES||||Piano con Sabor|
+2016-02-11|Conservatorio Marcos Redondo, Auditorio Manuel de Falla|Ciudad Real|ES|||||"Impulse" CD presentation
+2016-02-13|La Quinta de Mahler|Madrid|ES|||||"Impulse" CD presentation
+2016-02-15|Auditorio Sony (Fundación Albéniz)|Madrid|ES|||||"Impulse" CD presentation
+2016-02-20|Sala Unicaja de Conciertos María Cristina|Málaga|ES|||||"Impulse" CD presentation
+2016-03-01|Palau de la Música|Valencia|ES||||Sociedad Filarmónica de Valencia|
+2016-04-07|Auditorio Eduardo del Pueyo (CSMA)|Zaragoza|ES|||||"Impulse" CD presentation
+2016-05-10|CPM Federico Moreno Torroba|Madrid|ES|||||"Impulse" CD presentation
+2016-05-12|Auditorio y Palacio de Congresos Infanta Doña Elena|Águilas|ES|||||"Impulse" CD presentation
+2016-05-13||Murcia|ES|Orquesta Sinfónica de la Región de Murcia||||Poulenc: Concerto for two pianos
+2016-07-15|Castillo de Gibralfaro|Málaga|ES|||Festival de Gibralfaro||Mozart; Mendelssohn; Ravel; Gershwin
+2016-09-20|Teatro Real|Madrid|ES|Orquesta Sinfónica de Madrid|Maximiano Valdés|||Poulenc: Concerto for two pianos
+2016-10-13|Piano Salon Christophori|Berlin|DE|||||"Impulse" CD presentation
+2016-10-14|KontraPunkt Klavierwerkstatt|München|DE|||||"Impulse" CD presentation
+2016-10-19|Centro Cultural Sa Nostra|Palma de Mallorca|ES||||Sociedad de Conciertos de Palma de Mallorca|
+#source=https://www.duodelvalle.com/en/agenda.php?y=2017
+2017-01-15|Teatro Real|Madrid|ES||||Todos a la Gayarre (Fernando Palacios, "Una de piratas")|Bizet; Mozart; Ravel; Mendelssohn
+2017-01-21|Teatro Bulevar|Torrelodones|ES||||Ciclo de Grandes Conciertos (Torrelodones)|
+2017-03-06|Teatro Liceo|Salamanca|ES|||||"Impulse" CD presentation
+2017-06-27|Auditorio Nacional de Música|Madrid|ES|Orquesta de la Comunidad de Madrid (ORCAM)|José Ramón Encinar|||Poulenc: Concerto for two pianos
+2017-07-08|Palacio de Festivales|Santander|ES|Orquesta Sinfónica Freixenet (ESMRS)|Péter Csaba|||Poulenc: Concerto for two pianos
+2017-07-10|Palacio de Festivales|Santander|ES|||||Schubert; Debussy; Mendelssohn
+2017-07-12|Palacio de Festivales|Santander|ES|||||Ravel; Gershwin
+2017-08-11||Formentor|ES|||Sunset Classics Formentor||Mozart; Ravel; Ligeti; Gershwin
+2017-10-22||Meersburg|DE||||Internationale Schlosskonzerte Meersburg|Mozart; Schubert; Mendelssohn; Debussy
+2017-12-01|Auditorio Nacional de Música|Madrid|ES|Orquesta y Coro Nacionales de España (OCNE)|Juanjo Mena|||Bartók: Concerto for two pianos, percussion and orchestra
+#source=https://www.duodelvalle.com/en/agenda.php?y=2018
+2018-02-09||Gräfelfing|DE|||||Mozart; Mendelssohn; Schubert; Ligeti
+2018-02-10||Neubiberg|DE|||||Mozart; Mendelssohn; Schubert; Ligeti
+2018-03-22|Palacio Euskalduna|Bilbao|ES|Bilbao Orkestra Sinfonikoa|Martin Nagashima|||Bruch: Concerto for two pianos op. 88a
+2018-03-26|Palacio Euskalduna|Bilbao|ES||||Bilbao Orkestra Sinfonikoa chamber series|Schubert; Ravel; Debussy; Poulenc; Gershwin
+2018-08-04||Villanueva de los Infantes|ES|||Festival Internacional de Música Clásica de Villanueva de los Infantes||Schubert; Debussy; Poulenc; Ravel; Gershwin
+2018-10-24|Fundación Juan March|Madrid|ES||||Fundación Juan March|Mozart; Schubert; Brahms
+2018-12-15|Megaron|Athens|GR|||||Schubert; Falla; Lutosławski; Ravel
+#source=https://www.duodelvalle.com/en/agenda.php?y=2019
+2019-01-24|Teatro Monumental|Madrid|ES|Orquesta Sinfónica RTVE|Federico Jusid||RTVE season 2018/19|Jusid: Tango Rhapsody for two pianos and orchestra
+2019-08-12|Claustre del Seminari|Ciutadella de Menorca|ES|||Festival de Música d'Estiu de Ciutadella||Mozart; Ravel; Lutosławski; Ligeti; Corigliano
+2019-10-20||Gaggenau|DE|||||Mozart; Ligeti; Corigliano; Ravel; Lutosławski
+#source=https://www.duodelvalle.com/en/agenda.php?y=2020
+2020-10-20|Auditorio Nacional de Música|Madrid|ES||||Scherzo (Grandes Intérpretes)|Schubert; Corigliano; Ravel
+2020-11-12|Auditorio Municipal|Ourense|ES||||Enclave de Cámara|Schubert; Corigliano; Ravel
+#source=https://www.duodelvalle.com/en/agenda.php?y=2021
+2021-07-18||Meersburg|DE||||Internationale Schlosskonzerte Meersburg|Ligeti; Schubert; Brahms
+2021-07-31||Rodalquilar|ES|||Clásicos en el Parque||
+2021-09-23|Centro Cultural Miguel Delibes|Valladolid|ES|Orquesta Sinfónica de Castilla y León (OSCYL)|Pablo González|||Mozart: Concerto for two pianos K. 365
+2021-09-26||Soria|ES|Orquesta Sinfónica de Castilla y León (OSCYL)|Pablo González|Otoño Musical Soriano||Mozart: Concerto for two pianos K. 365
+#source=https://www.duodelvalle.com/en/agenda.php?y=2022
+2022-01-24|Teatro de la Maestranza|Sevilla|ES|||||Schubert; Corigliano; Ravel
+2022-03-05|Palacio Euskalduna|Bilbao|ES|||Festival Musika-Música||Saint-Saëns: Carnival of the Animals; Schubert; Ravel; Dvořák
+2022-07-23|Castillo de Gibralfaro|Málaga|ES|||Noches de Gibralfaro||Schubert; Ravel
+2022-08-17|Fábrica de Sargadelos|Cervo|ES|||Festival Bal y Gay||Mozart; Schubert; Bennett; Ravel
+2022-10-22|Fundación Juan March|Madrid|ES||||Fundación Juan March ("Variaciones")|Mozart; Schubert; Schumann; Bennett; Lutosławski
+2022-11-30|CAEM|Salamanca|ES|Orquesta Sinfónica de Castilla y León (OSCYL)|Pablo González|||Mozart: Concerto for two pianos K. 365; Poulenc: Concerto for two pianos
+2022-12-16|Teatro del Carmen|Vélez-Málaga|ES|||||Mozart; Schubert; Schumann; Bennett; Lutosławski
+#source=https://www.duodelvalle.com/en/agenda.php?y=2023
+2023-01-12|Palacio de Congresos Manuel Rojas|Badajoz|ES|Orquesta de Extremadura|Andrés Salado|||Brahms: Concerto for piano four hands and string orchestra
+2023-01-13|Palacio de Congresos|Mérida|ES|Orquesta de Extremadura|Andrés Salado|||Brahms: Concerto for piano four hands and string orchestra
+2023-02-19|Sibelius Academy Concert Hall|Helsinki|FI||||Helsinki Seriös|Schubert; Corigliano; Ravel
+2023-03-03|Auditorio Nacional de Música, Sala de Cámara|Madrid|ES||||Centro Nacional de Difusión Musical (CNDM)|Debussy; Poulenc; Milhaud; Saint-Saëns
+#source=https://www.duodelvalle.com/en/agenda.php?y=2024
+2024-04-27|Auditorio Centro de Folclore|Benagalbón|ES||||Concierto Jóvenes Intérpretes|Poulenc: Sonata for four hands
+2024-04-28|Auditorio Manuel de Falla|Granada|ES||||Piano con Sabor|Poulenc; Milhaud; Ravel
+2024-05-13|Auditorio Príncipe Felipe, Sala de Cámara|Oviedo|ES||||CIMCO Oviedo chamber series|Poulenc; Milhaud; Ravel
