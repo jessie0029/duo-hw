@@ -161,17 +161,17 @@ Work top to bottom, 3–5 items per run. Tick when done; note "(no archive found
 - [ ] Klavier-Duo Beldi/Kubo ("Klavier zu vier Händen", rausgegangen.de not fetchable) and Hamburg "Klavierkonzert zu vier Händen" (hamburg-tourism.de not fetchable) — identify — 5 Dec 2026 run: rausgegangen read — Beldi & Kubo, VENTANA Köln (Mozart K. 381, Fauré Dolly, Ravel Rapsodie espagnole, Schubert D 940/D 813) but no date shown; not added
 - [x] Claire Huangci & Alexei Volodin (two pianos; Künstlersekretariat Astrid Schoerke) — huangci-volodin.psv: Elbphilharmonie 2020, Theater Lindau 18 Jan 2027; Taunus Zeitung review 30 Oct 2025 (Bad Homburg/Kronberg?) — find date and further stops — 27 Nov 2026 run: Oberursel 26 Oct 2025 (Chopin-Gesellschaft Taunus — the Taunus Zeitung review), Seon/Seetal Classics 20 Sep 2026, Liestal/Baselbieter Konzerte 19 Jan 2027 added
 - [ ] Weltklassik am Klavier (DACH concert series in spa towns, Augustinum residences, Kurhäuser) — books piano duos (Gasratov, Churbanova); check weltklassik.de programme for all duo dates — excellent list of regional venues — 25 Nov 2026 run: termine list (2026 only) read; Duo Four Te Binzen 31 Dec 2026 + Aachen 2 Jun 2024 added; Laetitia & Philip Hahn programme is solo repertoire (not added); 2027 calendar and archive not reachable; Churbanova, Camón & Higuchi, Baumann & Mordvinov listed as duos without dates
-- [ ] Duo Timur & Ruslan Gasratov — Freiburg Augustinum 21 Nov + Bad Dürrheim 6 Dec 2026 added; find duo site / further dates
+- [x] Duo Timur & Ruslan Gasratov — Freiburg Augustinum 21 Nov + Bad Dürrheim 6 Dec 2026 added; find duo site / further dates — 7 Dec 2026 run: no duo site found; Bad Dürrheim Kurhaus 3 Oct 2027 is a Ruslan Gasratov solo recital (not added) (no archive found)
 - [ ] Duo Churbanova (Anastasia & Polina Churbanova) — Bad Ems Dec 2027 added; find further Weltklassik dates — 5 Dec 2026 run: Aachen Klangbrücke im Alten Kurhaus 3 Jan 2027 (Nutcracker) added to news-2026-12.psv
-- [ ] Katarina Knazovicka & Anna Khomichko (two pianos, Switzerland) — KuK Aarau 29 Nov 2026 added; find duo site
+- [x] Katarina Knazovicka & Anna Khomichko (two pianos, Switzerland) — KuK Aarau 29 Nov 2026 added; find duo site — 7 Dec 2026 run: no duo site; Khomichko appears only as soloist (GENUIN, Neuenhagen 2027 solo recital) (no archive found)
 - [ ] Duo Colafelice – Di Lecce (Leonardo Colafelice & Cristina Di Lecce, Puglia) — Ascoli Piceno Festival 1 Nov 2026 added; no duo site found
 - [ ] Ascoli Piceno Festival — "Young Stars" section and piano days; check past editions for duos
 - [ ] Klavierduo Christine Rahn (Pirmasens/Pfalz; "Klavierduoabend Zauber der Kindheit", rheinpfalz review "Klavierduo Rahn") — christinerahn.de robots-blocked; find dates elsewhere — 21 Nov 2026 run: Bad Dürkheim Haus Catoir 4 Dec 2022 (Pfälzische Musikgesellschaft) added to news-2026-11.psv
 - [ ] Dotter-Stiftung Darmstadt (Dotter-Konzerte, Ernst-Ludwig-Saal Eberstadt) — Cerezo Falces & Ledesma two-piano orchestral transcriptions Sep 2024; check other Dotter-Konzerte for duos
-- [ ] Magdalena Cerezo Falces & Eric Ledesma (Spanish two-piano duo, orchestral transcriptions) — find duo site / concert list
-- [ ] Yichang & Yifei Tang (piano duo) — Magdeburg Gesellschaftshaus 20 Feb 2027; find further dates
+- [x] Magdalena Cerezo Falces & Eric Ledesma (Spanish two-piano duo, orchestral transcriptions) — find duo site / concert list — 7 Dec 2026 run: Ateneo de Madrid Jan 2019 programme PDF not fetchable; no duo site (no archive found)
+- [x] Yichang & Yifei Tang (piano duo) — Magdeburg Gesellschaftshaus 20 Feb 2027; find further dates — 7 Dec 2026 run: no further dates found (no archive found)
 - [x] Gesellschaftshaus Magdeburg "Klaviermusik" series — check other seasons for duos — 23 Nov 2026 run: 2026/27 brochure has only the Tang duo (already listed); earlier seasons not online (no archive found)
-- [ ] Klavierduo Madárdal (Katharina & Daniel Berrío Quintero) — Philippsburg 2025; Philippsburger Konzertverein (also Mar 2023 concert with Katharina) — find further dates
+- [x] Klavierduo Madárdal (Katharina & Daniel Berrío Quintero) — Philippsburg 2025; Philippsburger Konzertverein (also Mar 2023 concert with Katharina) — find further dates — 7 Dec 2026 run: no further dates found (no archive found)
 - [ ] Mona & Rica Bard (two-piano sisters, Pfalz) — Freinsheim 2019; find further dates — 21 Nov 2026 run: Karlsruher Meisterkonzerte, Konzerthaus Karlsruhe 18 Nov 2018 added
 - [ ] Von-Busch-Hof konzertant (Freinsheim) — check other seasons for piano duos
 - [ ] Gert Hecher & Ema Jedličková-Gogová (fortepiano duo, Vienna/Brno) — Münster 2018; find further dates
@@ -298,3 +298,8 @@ Work top to bottom, 3–5 items per run. Tick when done; note "(no archive found
 - [ ] Duo Pianistico Valente-Larosa (Giovanna Valente & Concetta Larosa, opera fantasies four hands) — Pistoia 1 Dec 2023 added; find further dates
 - [ ] Viola Lenzi & Isabella Gori (Stabilis Duo, Trinity Laban, four hands) — St Nicholas Church Brighton recital (fringereview, May 2026, date not stated); find dates
 - [ ] Malte Mevissen & Yury Ilinov ("Klangbrücken – Vier Hände, ein Flügel", tip-berlin listing not fetchable) — Berlin, find date/venue
+- [ ] Hermanas Beiztegui (Spanish two-piano sisters) — Granada Auditorio Manuel de Falla 15 Feb 2026 added; find duo site / further dates
+- [ ] Martha Argerich & Pablo Galdo — OSN / Perry So, Pamplona 15 Nov 2024 added (Shostakovich Concertino, Carnival); look for other Argerich–Galdo duo dates
+- [ ] Fundación Baluarte Pamplona (OSN season + Baluarte recital series) — Labèque 2016/2023, Argerich & Galdo 2024; check other season brochures (baluarte.com/medios PDFs) for duos — strong ES target
+- [ ] Dúo Cervantes (María Márquez Torres & Luis Herman Miranda, four hands, Málaga/Mexico) — Spanish Embassy Warsaw programme PDF (undated); find dates
+- [ ] Lucerne 13 Jan 2027 Argerich / Pletnev / Lim with Luzerner Sinfonieorchester (Le Piano Symphonique) — programme lists Schubert/Liszt/Rachmaninoff; check for two-/three-piano works
