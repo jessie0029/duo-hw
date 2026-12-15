@@ -172,10 +172,10 @@ Work top to bottom, 3–5 items per run. Tick when done; note "(no archive found
 - [x] Yichang & Yifei Tang (piano duo) — Magdeburg Gesellschaftshaus 20 Feb 2027; find further dates — 7 Dec 2026 run: no further dates found (no archive found)
 - [x] Gesellschaftshaus Magdeburg "Klaviermusik" series — check other seasons for duos — 23 Nov 2026 run: 2026/27 brochure has only the Tang duo (already listed); earlier seasons not online (no archive found)
 - [x] Klavierduo Madárdal (Katharina & Daniel Berrío Quintero) — Philippsburg 2025; Philippsburger Konzertverein (also Mar 2023 concert with Katharina) — find further dates — 7 Dec 2026 run: no further dates found (no archive found)
-- [ ] Mona & Rica Bard (two-piano sisters, Pfalz) — Freinsheim 2019; find further dates — 21 Nov 2026 run: Karlsruher Meisterkonzerte, Konzerthaus Karlsruhe 18 Nov 2018 added
+- [ ] Mona & Rica Bard (two-piano sisters, Pfalz) — Freinsheim 2019; find further dates — 21 Nov 2026 run: Karlsruher Meisterkonzerte, Konzerthaus Karlsruhe 18 Nov 2018 added — 15 Dec 2026 run: bechstein.com and audite pages list no dated concerts; no new dates
 - [x] Von-Busch-Hof konzertant (Freinsheim) — check other seasons for piano duos — 9 Dec 2026 run: wochenblatt-reporter listings searched; only Mona & Rica Bard 4 May 2019 (already listed) is a piano duo
 - [x] Gert Hecher & Ema Jedličková-Gogová (fortepiano duo, Vienna/Brno) — Münster 2018; find further dates — 9 Dec 2026 run: no further dated duo concerts found (only Münster 2018, CD Blahetka Grand Duo)
-- [ ] Musikhochschule Münster "Auf der Suche nach dem vollkommenen Klang" (Sammlung Beetz historical pianos) — check other editions for duos
+- [ ] Musikhochschule Münster "Auf der Suche nach dem vollkommenen Klang" (Sammlung Beetz historical pianos) — check other editions for duos — 15 Dec 2026 run: Presseinformationen-alt index (first 10%) read: editions LXIX–LXXIII have no duo; two-piano items 2019 (Rave class "2–4–6–8" 25 Oct, Topalov/von Wienhardt Holst Planets 19 Nov) are student/teacher class concerts, not added
 - [ ] Marlies Debacker & Martyna Zakrzewska (two pianos, Köln; Feldman/Thomalla/Roos) — LOFT Köln, undated (musik-in-koeln.de); find dates
 - [ ] Martha Argerich & Jura Margulis — Stuttgart Liederhalle "Meisterpianisten" Feb 2026 (stuttgarter-zeitung review 13 Feb 2026, exact date not given); find date and other stops — 11 Dec 2026 run: stuttgart-tourist page read (Meisterpianisten 6th evening, Schubert D 608 / Nutcracker arr. Economou / Bald Mountain arr. Margulis) but no date; allevents gives 17 Mar 2026, conflicting with the 13 Feb review — not added
 - [ ] Piano Buddies (Klavier-Kamasutra comedy duo; Wassenberg Oct 2026) — entertainment, not classical; ignore unless classical dates appear
@@ -194,7 +194,7 @@ Work top to bottom, 3–5 items per run. Tick when done; note "(no archive found
 - [ ] "2 duos, 2 pianos, 4 mains, 8 mains" Paris 29 Nov 2026 (agendaculturel.fr not fetchable) — identify duos
 - [x] Wiener Jeunesse Orchester, Theater an der Wien — possible two-piano concerto programme (wien.info not fetchable); check — 13 Nov 2026 run: two-piano concerto was Gugg/Poulenc at Musikverein 20 Sep 2026 (added); wien.info still not fetchable
 - [x] Wang Piano Duo (Susan & Sarah Wang, Schwerin twins) — wang-piano-duo.psv: 14 European dates 2015–2019 from wangpianoduo.com events archive
-- [ ] Klavierduo Festival Bad Herrenalb (International Piano Duo Festival/Competition, with Südwestdeutsches Kammerorchester Pforzheim) — check line-ups of past editions
+- [x] Klavierduo Festival Bad Herrenalb (International Piano Duo Festival/Competition, with Südwestdeutsches Kammerorchester Pforzheim) — check line-ups of past editions — 15 Dec 2026 run: (no archive found) — searches return only Stenzl prize lists, no festival line-ups
 - [x] Kyburgiade (Kyburg, CH) — booked Wang Piano Duo 2019; check other years for duos — 29 Nov 2026 run: kyburgiade.ch and Wayback not fetchable; Ariadita Duo (Haering & Statovci) 6 Aug 2018 found via szenik.eu + duo archive (ariadita.psv); other years unchecked
 - [ ] Çağla Gürsoy & Grigory Gruzman (Weimar) — Dotter-Konzert Darmstadt 14 Mar 2027 added; look for further four-hand dates
 - [x] London Piano Festival (Kings Place; founded by Katya Apekisheva & Charles Owen, who open it as a duo) — check all editions for duo concerts with exact dates — 29 Nov 2026 run: london-piano-festival.psv: 53 duo pairings 2016–2026 from Kings Place pages + reviews; 2026 Mozart Gala pairings not stated; superseded undated 2018-10 line removed from news-2026-11.psv
@@ -290,8 +290,8 @@ Work top to bottom, 3–5 items per run. Tick when done; note "(no archive found
 - [ ] Kammermusikfestival Spannungen (Heimbach, Eifel) — Dörken duo 2024 (Rachmaninoff Symphonic Dances, Debussy En blanc et noir); check other editions for piano duos
 - [ ] Internationales Musikfestival Koblenz — Dörken duo 2023 + 2025; check other editions for duos
 - [ ] Molyvos International Music Festival (Lesbos, GR; founded by the Dörken sisters) — check line-ups for other piano duos
-- [ ] Fundación Juan March Madrid — regular four-hand/two-piano recitals (del Valle 2010–2026, "Miércoles. A cuatro manos"); check its concert archive for other duos
-- [ ] Internationale Schlosskonzerte Meersburg — del Valle 2017/2021; check other seasons for duos
+- [x] Fundación Juan March Madrid — regular four-hand/two-piano recitals (del Valle 2010–2026, "Miércoles. A cuatro manos"); check its concert archive for other duos — 15 Dec 2026 run: fundacion-juan-march.psv: 14 duo concerts 2005–2026 from programme PDFs (recursos.march.es cc495, co2730, co2990, cc610, 15_34958) and 2025-26 season brochure (Dúo Scarbó, Aguado & Mariné, Atlantis, Melikyan & González Sanz, Díaz Yanes & Saldaña, Abelló & Vela, Moreno Gistaín 2007/2025, Anber, Rodiles & P. Sánchez, Antón & Maite, Ránki & Klukon, Leonskaja & Drake, Dúo Pleyel); 2024-25 brochure has no duos; jazz/boogie two-piano evenings (Coloma & Muschalle, Delgado & Salvador 2025-26) not added
+- [x] Internationale Schlosskonzerte Meersburg — del Valle 2017/2021; check other seasons for duos — 15 Dec 2026 run: SSG press releases 2022 + 2024 read: only duo Walachowski 21 Jul 2024 (already listed); Dian Baker & Eckart Sellheim Mendelssohn programme Oct 2009 (schwaebische.de, exact date not stated) not added; 2027 calendar lists no concerts yet
 - [ ] Dúo del Valle 2005–2009 agenda pages (duodelvalle.com/en/agenda.php?y=2005…2009, need URL approval; may not exist)
 - [ ] Duo Nuages (Cristina Donnini & Scilla Lenzi, Tuscany, four hands; Barber/Piazzolla/Ghilarducci) — Pistoia 2023 + 2025 added; find further dates
 - [ ] Syndesi Piano Duo (Matilde Consoli & Federica Rossi, four hands) — Pistoia 22 Mar 2024 added; find duo site / further dates
@@ -315,3 +315,9 @@ Work top to bottom, 3–5 items per run. Tick when done; note "(no archive found
 - [ ] Duo Bras-Metalli (two women pianists, Lazio; "Fiabe a quattro mani") — Nettuno Forte Sangallo 12 Dec 2026 added; first names unknown — find members/further dates
 - [ ] Onyx Klavier Duo (Marie-Thérèse Gleim (listed by HfM Würzburg as Marie-Thérèse Zahnlecker) & Jonas Gleim; HfM Würzburg; CD "Souvenirs", IAN Records) — Burgdorf Scena 17 Jan 2027 added; opened 41st Karel-Kunc-Wettbewerb, Dürkheimer Haus Bad Dürkheim (rheinpfalz, robots-blocked, undated); no duo site found
 - [ ] Stabilis Duo (Viola Lenzi & Isabella Gori, four hands, Trinity Laban) — St Nicholas Church Brighton, May 2026 (fringereview, date not stated) — find dates
+- [ ] Dúo Moreno Gistaín (Juan Fernando & José Enrique Moreno Gistaín, Spanish brothers, four hands) — Fundación Juan March 2007 + 2025 added; find duo site / concert list
+- [ ] Atlantis Piano Dúo (Heidi Sophia Hase & Eduardo Ponce, Madrid) — Juan March 2003/2006; find further dates
+- [ ] Dúo de Pianos Anber (Fermín Bernetxea & Horacio Sánchez Anzola, Basque two-piano duo) — Juan March 2009; find duo archive
+- [ ] Antón & Maite Piano Dúo (Antón Dolgov & Maite León) — Juan March Jóvenes intérpretes Oct 2025 ("Mort au printemps"); find duo site
+- [ ] Romain Nosbaum & Florin Mantale (Luxembourg/Romanian piano duo) — Concertgebouw Amsterdam 21 Feb 2027 added; find duo site / archive
+- [ ] Fundación Juan March older programme PDFs (recursos.march.es/culturales/documentos/conciertos/*.pdf) — many 2005–2017 duo programmes not yet located; search by duo names
