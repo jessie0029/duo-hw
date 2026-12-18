@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-18T05:33:11.341Z",
+ "updated": "2026-12-18T12:57:14.323Z",
  "items": [
+  {
+   "title": "Chinese trader reveals sale of Japanese pianos to North Korea",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa2tmSF85b2lIODBsRUpTc25kWnQ5VllkYVVXNHg3aHJhRmlBQzRyWXN2WDJxeUpoczZrWmJ3cnFDeEpjOENaQmV3S2FJM0pCdWhrX0R1dHpUUW93c3Rqekc3TFZ0MUQ3Ym5RZ1Fnc1ZQOTFGeTFGU01ZM1BNeXBYLXktTkFjcTZCMURWY2ZNVE1YQlhWaUhWRw?oc=5",
+   "source": "NK News",
+   "sourceUrl": "https://www.nknews.org",
+   "date": "2026-12-18T06:56:08.000Z",
+   "keyword": "two pianos",
+   "lang": "en"
+  },
+  {
+   "title": "Be-Flügelt im Porträt: Zwei Freunde und die Kunst, das Leben nicht zu verspielen",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpaUxSdFFVSExZYXNlc2U2N0pOeFNsQW1NeGFUOFdDYmJTOThyc2IzcmtGc25WbXVyWk1GcmJKekxEa09oczVYLU5JWEZIcWVNaWVrbDRIOVdZeUNibjBGRmpqTnY2aFk?oc=5",
+   "source": "Schwerin Lokal",
+   "sourceUrl": "https://schwerin-lokal.de",
+   "date": "2026-12-18T06:38:49.000Z",
+   "keyword": "Klavierduo",
+   "lang": "de"
+  },
   {
    "title": "IGIS Asset Management Successfully Holds Centerfield Winter Concert with Yewon School Students",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pN1dFX1FpVmR5X21Gc2pabTdTRXBVOFdLMHNwbkloSkFrTzhyTlhaYXN3MnhKWGFqOGdRWE9ELW83YkdJMi0xVW5uU1E5QUFpSTE5eU53MmxKS0tRM3Y5LWdpQUI?oc=5",
@@ -25,6 +43,15 @@
    "source": "Augsburger Allgemeine",
    "sourceUrl": "https://www.augsburger-allgemeine.de",
    "date": "2026-12-17T17:43:11.000Z",
+   "keyword": "Klavier zu vier Händen",
+   "lang": "de"
+  },
+  {
+   "title": "Im Zeitalter der KI hat das Barock sein letztes Wort noch nicht gesprochen",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVUpxOUtHMDUxQl9saWpsRF9QV0RaSEJTa1Mza28tb3puVXdWM0xQdmJ2TUtVMkVRVWpyUF9qTnhCZ0NIUGFtSUJmT0s1NkRSNm50bjVtVlgyOVJ4TVBGZG5acjJnMFp5Z2gzWXNHam9tMVRwOEFmUjNGb1NSWDdLQjNsYjdqcWM2VDl0X0xrTjdPeElUcEhacnpmYjdBdElhZjRxRHJLRVpjUQ?oc=5",
+   "source": "BackstageClassical -",
+   "sourceUrl": "https://backstageclassical.com",
+   "date": "2026-12-17T17:19:12.000Z",
    "keyword": "Klavier zu vier Händen",
    "lang": "de"
   },
@@ -252,6 +279,15 @@
    "date": "2026-12-10T16:43:34.000Z",
    "keyword": "piano duo",
    "lang": "en"
+  },
+  {
+   "title": "Klavierrezital mit Chopin und Brahms in La Laguna",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdWdlbDhZRzRvaEJNS2tlZFJSN0Y0NGdMZENWMDI3RGVicDEzYlNxMWNRQkRMaXVmdXpaV3NQRDh4aU1mMi12bXdnYXh4ODl4NENKVUJCTnRtVnV6Q1J4N3JxU0pnSFlTYS1Xay1BeW0wcEZ5TlRuMGZJZkpBa0g1Q2V3QVhHckxmQ0p2SWJEZ0YxUEFJT0RQYzA2OU9oR1lPZ1cyVjRwRmNZcXlwRUE?oc=5",
+   "source": "Teneriffa News",
+   "sourceUrl": "https://www.teneriffa-news.com",
+   "date": "2026-12-10T11:32:00.000Z",
+   "keyword": "Klavier zu vier Händen",
+   "lang": "de"
   },
   {
    "title": "Annual Silent Night Christmas Concert Raises Nearly $6,000 for Campus Food Bank",
@@ -1314,42 +1350,6 @@
    "date": "2026-11-14T05:00:00.000Z",
    "keyword": "piano four-hands",
    "lang": "en"
-  },
-  {
-   "title": "“INTRECCI SONORI” con l’Orchestra di Matera e della Basilicata il 15 novembre",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTklXYjBSZWNqRHl6ZDVQclE3YnQ0clJ3M1ZVSVlvNk13WXZFQ1RQOXpuLXRwVmlGT3NzeHJaQ0xjXzRHcEp0eHpTTlNJRi1uVFJGOUx2VDYyYV90ME02YXBOOTVTbUNRQkxMb2RlN1piM3V4RGlVNXZXb2JXZXRjWFRDVHdEOG96Zk9HNEJDSkdHQzI3ZGtacjY1OTQ0dktld015SVFkSlJXREt2MlJvTFN1UQ?oc=5",
-   "source": "Sud Italia Video",
-   "sourceUrl": "https://www.suditaliavideo.it",
-   "date": "2026-11-13T14:39:15.000Z",
-   "keyword": "duo pianistico",
-   "lang": "it"
-  },
-  {
-   "title": "Jugend-Musiziert-Vorbereitungsvorspiel: Klavier vierhändig und mit Streichinstrument",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQkcyWktCUERidDhDbVFBeTNwZk5CVkxQaGlVUnRIYkhOYkk1MzdtMVhqSTc1RVRJcjlUdmw0MVJTaW5CSGFtenc4X19UUEpjWmgyMTBTS3JiS3lBSTRrbzJKRUhnWkhCM0ZOeVNnMXBLNUx5YlZXZUR6SWthUU45VjM4QlRTdU94TWVjQWJHZkFJTUhFUUQ1Qnl6bEJSMjV5QzNhR2Q1T1p2LVVadUpKSlI4T2VXLThtUkhzdG92a0x6TUJTVGc?oc=5",
-   "source": "Mannheim.de",
-   "sourceUrl": "https://www.mannheim.de",
-   "date": "2026-11-13T12:39:43.000Z",
-   "keyword": "Klavier zu vier Händen",
-   "lang": "de"
-  },
-  {
-   "title": "Orgel-Duo Lenz spielt mit vier Händen und vier Füßen – Ein Feuerwerk",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMWtoUmRxU3pMb3g3WmxqRS1BcU5BNVVfNlZjOGZsNzhaMmRYd0Y0REZtdFRKTGVUVjZZNkxKdEcxNUhqdWFYNzh3TDZwVjk5bGdxMEtXVTBYQXhva3pibGNyVlNWQkprUlVVYU11eW4zcy1oODdoWnM5SmtiRDN5ZFViRDZjemVpRGFEV1ZiMlpfSExoVDBwVndKanBad1l1SlpPWEpiNUtSV0xNQ1lidTVXTXZiWXROZkFNSmsxUGZOSFdx?oc=5",
-   "source": "fnp.de",
-   "sourceUrl": "https://www.fnp.de",
-   "date": "2026-11-12T14:00:00.000Z",
-   "keyword": "Klavier zu vier Händen",
-   "lang": "de"
-  },
-  {
-   "title": "Klavierabend für 2",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xa3pxb1l4ajlINWVjbUxESlRoMHRUa1RGcEVQOTUxVHhQMWp6M05PQXRsb0FBSEQ0ZXFYQjVOM1VHSDFwbUduZ2cxUUd6bUZSYkxTMUV1Y2RKSlhzNFFXXzZOUFlxZVg4TUYtNWtwVWdCNDFCTXc?oc=5",
-   "source": "Stadtgemeinde Schwaz",
-   "sourceUrl": "https://www.schwaz.at",
-   "date": "2026-11-12T12:24:10.000Z",
-   "keyword": "Klavierduo",
-   "lang": "de"
   }
  ]
 }
