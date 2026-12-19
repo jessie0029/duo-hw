@@ -185,11 +185,11 @@ Work top to bottom, 3–5 items per run. Tick when done; note "(no archive found
 - [x] Pierre Boulez Saal Berlin — Leonskaja & Drake Schubert four hands 20 May 2027; check past seasons for piano duos (Berlin outreach target) — 27 Nov 2026 run: pierre-boulez-saal.psv added (Argerich & Barenboim 2017, Wendeberg & Hodges 2020, Aimard & Stefanovich 2023, Andsnes & Chamayou 2025, Stefanovich & Lečić 2026); Argerich & Barenboim 5 Sep 2021 (duo format unconfirmed) and Schiff & Nosrati Liebeslieder 27 Dec 2026 (with vocal quartet) not added
 - [ ] Maria-Magdalena Pitu-Jokisch (Berliner Schlosskonzerte) — four-hands programmes with changing partners (Wehner-Schaller, Fukumoto); check berlin.de listings for more dates
 - [ ] Piano Duo Festival Berlin (Exploratorium, 4–5 Nov 2026) — free-improvisation duos on two pianos; not classical, low priority
-- [ ] Wei Xie & Thomas Kreuzberger (four hands, Vienna/China) — Schwaz 2025 + Innsbruck 28 Nov 2026 added (news-2026-11.psv); no duo site found; look for further Austrian dates
-- [ ] Henrik Althaus & Valentin Behr (four hands, Buxtehude Kulturforum Sonntagscafé 8 Nov 2026) — find further dates
-- [ ] Kulturforum am Hafen Buxtehude — books four-hand duos (Becker Sisters, Klavier-Duo Sönke & Ulrich, Althaus & Behr); check kreiszeitung-wochenblatt.de listings for dates
-- [ ] Vienna Piano School series at Ehrbar Saal (Vienna) — check ehrbarsaal.at concert listings for other piano duos
-- [ ] Klavierduo Maria & Sofia (Maria Shvydkiv & Sofia Chaikina, Hannover; Ukrainian/Italian-trained) — Bürgerhaus Misburg 13 Nov 2026 added; find further dates
+- [x] Wei Xie & Thomas Kreuzberger (four hands, Vienna/China) — Schwaz 2025 + Innsbruck 28 Nov 2026 added (news-2026-11.psv); no duo site found; look for further Austrian dates — 19 Dec 2026 run: (no archive found) — search finds no further duo dates
+- [x] Henrik Althaus & Valentin Behr (four hands, Buxtehude Kulturforum Sonntagscafé 8 Nov 2026) — find further dates — 19 Dec 2026 run: (no archive found) — only the Buxtehude Sonntagscafé article
+- [x] Kulturforum am Hafen Buxtehude — books four-hand duos (Becker Sisters, Klavier-Duo Sönke & Ulrich, Althaus & Behr); check kreiszeitung-wochenblatt.de listings for dates — 19 Dec 2026 run: kreiszeitung-wochenblatt tag page read: only Brüder Martensen 1 Sep 2024 (pop/film four hands, not added); Becker Sisters article not fetchable (no archive found)
+- [x] Vienna Piano School series at Ehrbar Saal (Vienna) — check ehrbarsaal.at concert listings for other piano duos — 19 Dec 2026 run: ehrbarsaal.at/en/konzertarchiv (Dec 2022–Jan 2026) read → ehrbar-saal.psv: ShinPark 23 Mar 2024, Balyan & Torbianelli 18 May 2025, Duo Fountos-Pavlou 24 Nov 2025, Ivanov brothers 26 Apr 2026 (KlavierTotal)
+- [x] Klavierduo Maria & Sofia (Maria Shvydkiv & Sofia Chaikina, Hannover; Ukrainian/Italian-trained) — Bürgerhaus Misburg 13 Nov 2026 added; find further dates — 19 Dec 2026 run: (no archive found)
 - [ ] Nigel Clayton & Imma Setiadi (UK piano duets) — Benslow Music, Hitchin, Fri 13 Feb (year not stated, likely 2027); confirm
 - [ ] "2 duos, 2 pianos, 4 mains, 8 mains" Paris 29 Nov 2026 (agendaculturel.fr not fetchable) — identify duos
 - [x] Wiener Jeunesse Orchester, Theater an der Wien — possible two-piano concerto programme (wien.info not fetchable); check — 13 Nov 2026 run: two-piano concerto was Gugg/Poulenc at Musikverein 20 Sep 2026 (added); wien.info still not fetchable
@@ -237,7 +237,7 @@ Work top to bottom, 3–5 items per run. Tick when done; note "(no archive found
 - [ ] Klavierduo der Philharmonie Salzburg (Serbian-Hungarian duo, Mozarteum Salzburg) — philharmoniesalzburg.at/en/klavier-duo/ names no members or dates; check Konzertarchiv
 - [x] Klavierduo Adrienne Soós & Ivo Haag (Switzerland) — myswitzerland.com listings; find dates — 1 Dec 2026 run: Seehof Küsnacht 17 Jan 2027 added (news-2026-12.psv); classicpoint.net/konzert/klavierduo-soos-haag-138099 is the presenter listing
 - [ ] Dublin Piano Series (Ireland) — multi-pianist two-piano/four-hand evenings (2026: "2 Pianos, 4 Hands"; Nov 2026 "Passionate Variations" not found); Dearbhla & Finghin Collins duo recital (journalofmusic listing 13-02-23) — find venue/date
-- [ ] Yeh & Wille Piano Duo — Elbphilharmonie archive entry; find dates
+- [x] Yeh & Wille Piano Duo — Elbphilharmonie archive entry; find dates — 19 Dec 2026 run: Lina Yeh & Rolf-Peter Wille (Taipei), Elbphilharmonie Kleiner Saal 4 Jul 2019 added (news-2026-12.psv); no European duo archive
 - [ ] Evgenia Rubinova & Michail Lifits (two pianos) — Parktheater Augsburg 22 Nov 2026 "Lebensstürme" (news file); evgeniarubinova.com has no duo archive, operabase shows no duo dates — find further duo stops
 - [ ] Klavierduo Eckerle — klavierduo-eckerle.de/en/concerts (not fetchable from cloud, needs URL approval); possibly the Rosenheim benefit duo of 28 Nov 2026 (rosenheim24 article not found by search)
 - [x] Stabilis Duo (Viola Lenzi & Isabella Gori, four hands) — St Nicholas Church Brighton 2026 (fringereview, undated); find dates — duplicate of item above
@@ -251,7 +251,7 @@ Work top to bottom, 3–5 items per run. Tick when done; note "(no archive found
 - [ ] Jussen × Academy of St Martin in the Fields tour May 2026 — Düsseldorf Tonhalle (KTK Heinersdorff, day not stated) still missing
 - [x] Martha Argerich, Mikhail Pletnev & Yunchan Lim (Lucerne, luzern.com not fetchable) — check whether duo/two-piano works — 11 Dec 2026 run: luzern.com read — Argerich & Pletnev play Schubert/Pletnev Unfinished D 759 on two pianos; added (argerich-duos.psv)
 - [x] Sugiko Chinen & Luca A. M. Colombo (Milan four-hands duo; sugikochinenandlucacolombo.com/past-concerts) — 7 duo concerts 2024–25 added (chinen-colombo.psv); Colombo also plays violin-piano with Marco Reiss (Seven Arts Bari 21 Nov 2026 — not a piano duo)
-- [ ] Universität Bremen Mittagskonzerte (Theatersaal, free lunchtime series) — 2 four-hands duos in WS 2025/26 (Bollero & Wainz, Gade & Solare); check other semesters — Juan María Solare (Bremen pianist-composer) plays four hands regularly
+- [x] Universität Bremen Mittagskonzerte (Theatersaal, free lunchtime series) — 2 four-hands duos in WS 2025/26 (Bollero & Wainz, Gade & Solare); check other semesters — Juan María Solare (Bremen pianist-composer) plays four hands regularly — 19 Dec 2026 run: semester overview (SoSe 2018–WiSe 2026/27) lists titles only; SoSe 2026 has no four-hand concert; only the two WS 2025/26 duos (already listed) identifiable (no archive found)
 - [ ] Freundeskreis für Musik und Kunst Marl ("PIANO! – Klassik im KuZ Erlöserkirche", piano-ek.net) — Hrynevych & Shykyta Feb 2026 added; 26 Dec 2026 Schubert D 940 with Aiki Mori / Volker Zwetzschke / Oleg Poliansky (pairing not stated); Zwetzschke & Poliansky duo since 2013/14 — find duo dates
 - [ ] Prospettive Music Festival Matera (LAMS Matera / Ass. R. D'Ambrosio) — Schiavo-Marchegiani 22 Nov 2026 added; check other editions for duos
 - [ ] Unione Musicale di Torino — Jussen 25 Nov 2026 added; also Alberto Miodini & Pierpaolo Maurizzi 7 Mar 2027 (check if duo); check past seasons for piano duos
@@ -324,3 +324,10 @@ Work top to bottom, 3–5 items per run. Tick when done; note "(no archive found
 - [ ] Kolesnikov & Tsoy undated appearances — Romanian Radio Orchestra Poulenc (Bucharest, Apr 2027), Gewandhaus Leipzig Beethoven 9 for two pianos (May 2027, anniversary festival), Turner Sims Southampton (Jan 2027), Klavier-Festival Ruhr, Konzerthaus Berlin, Piano aux Jacobins — find exact dates
 - [ ] Ragged Music Festival (London/Amsterdam, founded by Kolesnikov & Tsoy 2019) — check line-ups for other piano duos
 - [ ] Associazione Seven Arts Bari — Aventaggiato-Matarrese 17 Dec 2026 (Glass/Carnival) added; Aventaggiato-Matarrese also at Acquaviva delle Fonti 4 Dec 2024 (Puccini four hands) and 4 Dec 2025 (with actor Massimo Verdastro, Pasolini) — baritoday pages not fetchable; confirm
+- [ ] Duo Fountos-Pavlou (Christos Fountos & Ellada Angelina Pavlou, two pianos, Vienna/Greece) — Ehrbar Saal 24 Nov 2025; tovima article on Angelina Pavlou in Athens — find further dates
+- [ ] Martin & Vasil Ivanov (piano duo brothers; KlavierTotal series, Ehrbar Saal 2026) — ivanov-martin.com may list duo programmes/dates
+- [ ] Mikayel Balyan & Edoardo Torbianelli (four hands, historical pianos, Vienna/Basel) — Ehrbar Saal 2025; find further dates
+- [ ] Piano City Athens (Deree / ACG, annual May festival) — 2026 programme has two two-piano duos; check 2024/2025 programme PDFs (acg.edu) for more
+- [ ] Onassis Stegi Athens — Piano for Two (Pincetić & Sakellaridis) 2011/2019; check Onassis archive for other piano duos
+- [ ] Ledra Music Soloists (Nicosia, CY) / Pharos Arts Foundation (Cyprus) — Duo Immersio 2025; ECKOduo (Emre Öztek & Chisato Kusunoki) on Pharos — check for dated duo concerts
+- [ ] Duo Immersio (Mujie Yan & David Anastasiou, Glasgow) — Nicosia 2025; find UK duo dates
