@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:51:07.325Z",
+ "updated": "2026-12-21T15:41:27.906Z",
  "items": [
   {
    "title": "Weltklassik am Klavier: Duo Four Te spielt zu Silvester im Rathaus Binzen",
@@ -9,6 +9,15 @@
    "date": "2026-12-20T09:21:35.000Z",
    "keyword": "Klavier Duo",
    "lang": "de"
+  },
+  {
+   "title": "L’eleganza di Strauss per il concerto di Natale di Seven Arts",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONjJfeWFnZmFwelFrdGdQV1Y0bmQ2bG45UERpZ2pjZ09vVWRfbmoxYUNGU1pPOTl6U3dMb3BmOER1REFCNjljT1NwWWlCRVItaDdjWU4wTVpEVXlnUDIwUEVoTjYyaVNWSlM0dUlhZ0VtRFdaWWVRRmR2LTI5cmkzejB1c2haZVBFc3E3UXJZNVI4NkltM2VBNmdvQTUzeTRPaHhEaV9nVnQxQ2xERWs2eFltdGVzNklhNWdMdkcwaTBfQ3lkQS02LUlIX1p3R0NrTXIxQVhhQno2aVVkbEJHZVRWN0hkQQ?oc=5",
+   "source": "BariToday",
+   "sourceUrl": "https://www.baritoday.it",
+   "date": "2026-12-20T04:35:40.000Z",
+   "keyword": "duo pianistico",
+   "lang": "it"
   },
   {
    "title": "Saint-Saëns - Polonaise für zwei Klaviere Op. 77 am 26. Dezember 2026 um 09:42 Uhr auf Classica",
@@ -704,6 +713,15 @@
    "lang": "it"
   },
   {
+   "title": "Australian National Academy of Music: Emil Holmström – Sibelius Meets Busoni",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BWWxwSUFGekRFdlhUOFdrUXRmakpXa25CR0JTc0l5N19NU3RIUjdVT3Y3bUtiWW1TbUdNMlp2SmFwbENhZ2R6SlZmQ3Y3VjZZWlViMHFoVUk5RWxHcUEtSHBLZ3FJcmpyc1hkdnFYeWVUa2ViY1AyODBEYWFQZw?oc=5",
+   "source": "Limelight magazine",
+   "sourceUrl": "https://limelight-arts.com.au",
+   "date": "2026-12-01T16:32:41.000Z",
+   "keyword": "piano duo",
+   "lang": "en"
+  },
+  {
    "title": "Junge Talente und A-cappella-Chor begeistern bei Musistund in Teisendorf",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN2Zwb3R4d3dkSnNabGxCd0RLZncyZS0ycFMxX21ILUI5clVtRXNDY0ppZF9hUWYwWF9neHBiSlNuRDZoYkdiR0RGelE3WGFUcjlCaUtGZHVsN3o5YkdSTUxQUFBnSWV4N3BOOHNTWngxci1QclZ3aW52c014LW9CcGE2REZ6QXpJSnljeEt4UElId08wdFBKam85a1g1MFgyQ2dWV1pRM0Jfb0xtNzgwZmFoR3JKLUJSZmllREU0MjJzLWoxZDZqdXNvRFZuQQ?oc=5",
    "source": "BGLand24",
@@ -1330,24 +1348,6 @@
    "source": "Cosenza Post",
    "sourceUrl": "https://www.cosenzapost.it",
    "date": "2026-11-17T14:35:10.000Z",
-   "keyword": "duo pianistico",
-   "lang": "it"
-  },
-  {
-   "title": "Klavierduo \"Gugg\": Klassisches Klavierkonzert in der Landesmusikschule Ried",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeldEcnpwT2V2QnFqSFhOMzNsMklNcnpON3pLVHUzTm1lWjhqSVZNWkRLQWZxUnlDTFBKMWVvbTMtNmtQWTJDOFZpSGhqaXlUalh5dUg1SV9nRkVxR1c1MEtPLTBtMEFUSE15dF9senhCdkExTC1nc0I1NUh6aG4tSm1NSlRTbkpYS0h4UlYwR3hyTGRKTmxYOVFZN0Z5STFSZGEweDZkeXY4VTA?oc=5",
-   "source": "MeinBezirk.at",
-   "sourceUrl": "https://www.meinbezirk.at",
-   "date": "2026-11-17T14:17:45.000Z",
-   "keyword": "Klavierduo",
-   "lang": "de"
-  },
-  {
-   "title": "Trapani, Campanella e Leone incantano con le diverse anime di Schubert",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGdMR1pZbmo2RzdRUDVndDROaEtIVkdQOFEwcWp6LURuN3V2OW5DaTJiR3ozeU9KdzB0V3VCLU9tSDRPUGh6dVZMYmhEYmluUXNIRU9ZOERDeVB6RTlUQ0dWTnNfREZUQV90SWtzOHk0Zmg5VzNkVVA0Y0xLV3AyTWlOT0NMNzFjaHhRRF83aUZ4ZC1OX0dPZktYZHhzT0JZU1hMX1Zn0gGrAUFVX3lxTFBBM09yRk1iUHFnYkI0WHllLXozbWpyQ3B5ejNGWnZmNDBUT090V3pITHYzaFJHWWdyLU9ncFZPMFlEVkJtZE8xR2ttQ1VpQi1rS0UxWjFicjd1bU1IUjhPTHBYb190SnVfMlBxNlZxclJaVWlXdUxBazdyWDg4NmZITlN5aTkwSWJjXzBQcHpZbm9lNDRZY0ppQUZ4NHg5UGVvdlNGTW5GZGZjcw?oc=5",
-   "source": "primapaginatrapani.it",
-   "sourceUrl": "https://www.primapaginatrapani.it",
-   "date": "2026-11-17T08:44:00.000Z",
    "keyword": "duo pianistico",
    "lang": "it"
   }
