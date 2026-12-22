@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:17:07.699Z",
+ "updated": "2026-12-22T23:15:10.285Z",
  "items": [
   {
    "title": "Rundfunk-Sinfonieorchester Berlin - 20 flotte Finger - Weihnachtskonzert mit Lucas und Arthur Jussen",
@@ -17,6 +17,15 @@
    "sourceUrl": "https://www.broadwayworld.com",
    "date": "2026-12-22T04:38:43.000Z",
    "keyword": "piano four-hands",
+   "lang": "en"
+  },
+  {
+   "title": "Mariposa Series at Music Academy",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84V0czSUtUdjNmUjl6b1FOQ1lSVDJzczJacTRnUXpyRVJRZnZiX0JOYkEyRXIyQll0akUyeFNvTFk1cmVudDRDcldTM2loZndIZ0VxVUtneGhWd1NnQjVyUDlINDA2anlXY0R3cHZ0VFEzQ1BN?oc=5",
+   "source": "Santa Barbara Independent",
+   "sourceUrl": "https://www.independent.com",
+   "date": "2026-12-20T20:15:09.000Z",
+   "keyword": "piano duo",
    "lang": "en"
   },
   {
@@ -1339,15 +1348,6 @@
    "source": "HÖRZU",
    "sourceUrl": "https://www.hoerzu.de",
    "date": "2026-11-18T03:56:26.000Z",
-   "keyword": "Klavier zu vier Händen",
-   "lang": "de"
-  },
-  {
-   "title": "Klavierduoabend „Lebensstürme“: Mit 20 Fingern auf 88 und 176 Tasten",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNEhVOXhFbllhM2ZpcUJMRktNM2Jfd3c3NFo5VDlmdmVkV2Z6STFEZ0Z1dzg5ODVYMExYdzF1RElJa0I3a2xNTHRyQUxydUcwYlRFcXZjMHRBZklnclNUMnB4TU5JUXVHbGI4NGRtUENIWGpxMWZjb2dDMWlnVk5BaWxmYjE5bGUwZkhJU0NwNUZqRGRxMVBSdWtNTQ?oc=5",
-   "source": "Die Augsburger Zeitung |",
-   "sourceUrl": "https://www.daz-augsburg.de",
-   "date": "2026-11-17T23:02:45.000Z",
    "keyword": "Klavier zu vier Händen",
    "lang": "de"
   }
