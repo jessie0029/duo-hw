@@ -1,12 +1,30 @@
 {
- "updated": "2026-12-25T18:47:41.576Z",
+ "updated": "2026-12-26T06:08:21.838Z",
  "items": [
+  {
+   "title": "LIVE aus der Berliner Philharmonie - Live: Weihnachtskonzert in der Berliner Philharmonie",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLUpGNkhwOU12SXhvMkw5cFl4NjFYREdjbjBZOFd3UXUta3ZwMlhwUHlSVmo0VkJXbC10c1pOMkNFZ29QZWMxOTItdmhLNlZta19RM0NKN0JyVlAxNktVMms4bEROUHVrV2w4ZVdBcHJUVENOaks0T3F6dE82ZjdZVHhGd28zekN5OUN0Y01TSEE5bDhOQXc?oc=5",
+   "source": "rbb | radio3",
+   "sourceUrl": "https://www.radiodrei.de",
+   "date": "2026-12-26T01:04:07.000Z",
+   "keyword": "zwei Klaviere",
+   "lang": "de"
+  },
   {
    "title": "Pianist Alla Melnychuk celebrates a Ukrainian Canadian Christmas",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWTg0OGNBTTY0TjFQc0hNUEJLdGJyQjNKRkt2Q28zR1h5bFBfdGNlV2YzbVJmR09Gb05fWFNSVlFTNTlLSm84RnA5S2pGbUpTNFUtdzI1bVVzdW9TQlN4dEFXZ3I3SHBGeFl1bUo1dGVKcERqOUdQd2M3aC1kTXJyTF96LWF4eG1DMXVha2VOb1dvMXFfRDZRWXBaWEVKTDVieDRyZWdfd3JsbVZqUFg5eVF1TVZwUkJMeDFiTVRQOFBfTW16aGc?oc=5",
    "source": "CBC",
    "sourceUrl": "https://www.cbc.ca",
    "date": "2026-12-25T09:36:39.000Z",
+   "keyword": "piano duo",
+   "lang": "en"
+  },
+  {
+   "title": "Every teenager’s favorite piece Chopin’s Fantaisie-Impromptu is one of the most recognizable works in the piano repertoire, famous for its flowing virtuosity and tricky four-against-three rhythm. But mastering the notes is onl...",
+   "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQRkE3OFFVcmtjWGd6bldsOEw3c0FTWlFwbGh4WDcxZEtIdERzcy1zWjRjYmViSEhVMHUwZnIwZm0yakFTV2xJOGtPdmYxOVpsbkU4Y3JKOWFCWHc0eEM1V3FJSDliQkJPeHJSYnFQaE13dXdoTHhSZzZHRnVKN2FNYmlSOU5Ubjh6ZFRtUjFkaHhQTXB6UFZxSUNEZERkaTFqVHNadGNuOEt0MnYyX2NwY0wtTWxrZjhZc3Vna3lyZnlUdlFRdnNzWGROdVRqOGs5bVcteDBNa21meUpFRWgwT3FYenFiSnByVVV0QVh0WGQ5eDFna0pUbG1falQ1ekMwSTdrQmVIRlBfMmlTcXdOZ2RNeExCeFIweUd1eTlyVFIwZk5vOFY5elRtZEQ0RXN3UThIUlFucmFoVVVmdHIzb19nN1hPY0VHU2JvMWpLM1QxNlVpOUFaa0NsRzlYTVJJWTRnbzQ3bG0yX1U4ellkMGNabnhxdm85WEtkeUFIRUw5VFgtZU43Qm5qRGtFa09CMWZSd1Z2d2dDZGM?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "sourceUrl": "https://www.newsbreak.com",
+   "date": "2026-12-25T09:20:26.000Z",
    "keyword": "piano duo",
    "lang": "en"
   },
@@ -722,6 +740,15 @@
    "lang": "en"
   },
   {
+   "title": "Klavierduo Shalamov: Klavierkonzert in Heilbronn",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQUpfYmZtNTByeWFQZk5mZHlHaGdWY3o5dW5LQkNubFM2eWx2di1UdGtUY3dqd2xPczViamMwMUt0Z3AtU1VzYy1QTUpyQVlYOTJ0NmdNRnFqRng4bExMbXZBVEtBaXRkMWNIQTNBWUFJQm1UYXd3N0szVk11Q3RnSFdGWVBKOUhGX3ZCaVRPT0RHSU9DTXR0OTUxd2lxenlYc1ZwSUcwRks4X3NFV3psd3dHNA?oc=5",
+   "source": "Stadt Heilbronn",
+   "sourceUrl": "https://www.heilbronn.de",
+   "date": "2026-12-06T22:17:51.000Z",
+   "keyword": "Klavierduo",
+   "lang": "de"
+  },
+  {
    "title": "Montanera, nella chiesa della Trasfigurazione Concerto di Natale tra repertorio sacro e grande lirica",
    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPZERQOTZZeTRxXzVoek91SmxYRTFGTFlZdFpCeFBTNlRJUFloNTZnaEdrSjVlTENXSlo1Si13LUtzaGg3Mktvc29qdHJ6NW5NdmxKQXlPbHl4dGQwU0YzenlJYXRjYXdJaFYzZnQ5aXRnLVVQV0w5WEpzd2RzLUR2Sk9NLW14YXZ6V2RNUmRJbkgwbmxEclJkYzdoaWJQZHhkVG81WnhHel9TWUt0ODRybjU5c0xlVWtvbXJ3UDJxMzR5Nmo3X3FVQnNVQmtTbG5hRDlmR0VHSHJrTm9NTFpZM2xudTBNQTZUQzk4MUFWOHBQdnhXdzhwWlBKMEhOSEh6MnNmQ1NaS05aU1hkeEQxMHpFVU5DQdIB_wFBVV95cUxOQWVlYnp3NGVOTXlxLWNWa01ySEI4RU9Vc0cyVTJybGpfTVRfcEtKZDBDOHBQdjYtVjRHdEtYbk5WcDkwdlFtbEF2NWpCNVVUbVMxYmxaamFHUERCUXA3Zl9NenNlQUFJcldtUEI0OXMwZkw4ZVJqUWVwQ1k5QlExbmxoVG0xQ3ZmQldUdWw3VWdKSk92V1I2ZTM4ZWZ5bW9kN2w0dW1ZaFN0aTN1dmZlVHhMRzR3d2F3TDBvT1lOS3BzTFFsTU0yMTQyb2U1eVZvTGI2Qm9hNVlfVWdGYTJVTG5BSkQxSHQ2QUxjRERLUjI2RjdlaXdDV2NBUnVTZFk?oc=5",
    "source": "TargatoCN",
@@ -1323,33 +1350,6 @@
    "date": "2026-11-20T08:34:00.000Z",
    "keyword": "Klavierduo",
    "lang": "de"
-  },
-  {
-   "title": "DUO PIANISTICO ARMELLINI-OMETTO | Lecce",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RYXMxbDJXSklJNHdxUWtkRWw4djMyeDdDR1JnYjJ2R2hkbkExOHBhZ3NQeGd0LS15Qk5rYWd2bGM2cmh0LVdPQzdoUEkzajIyVUNuend0TE1hc1JFVlY1Rw?oc=5",
-   "source": "il Tacco di Bacco",
-   "sourceUrl": "https://iltaccodibacco.it",
-   "date": "2026-11-20T08:00:00.000Z",
-   "keyword": "duo pianistico",
-   "lang": "it"
-  },
-  {
-   "title": "Classical Album Review: Ralph van Raat and Friends Take John Adams’s Chamber Music for a Spin",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWENrRkNKWXpIczF2bmZ1MHNMWDZ1WkN5cEdrWFdFSHcyQVpLcmoycUhBTEFhUVk2OTlTMWhJU1I0aENVNzhIS1RhYnhYdzdBeV9iTTRRR1pxSmZTTWlXV1ZZLVB0emg3STNoM191bk1DM2xhLXo0dTlDS1BSZm51UFp3TkhkMk10MEFYeHVMTEl5cDUtb0dTVFJWUmxDNDlCa0tvZFBla19ZdERuVU9oRU53cjFFVjJLVDF6VA?oc=5",
-   "source": "The Arts Fuse",
-   "sourceUrl": "https://artsfuse.org",
-   "date": "2026-11-20T08:00:00.000Z",
-   "keyword": "piano duo",
-   "lang": "en"
-  },
-  {
-   "title": "Concerto \"Venti anni in duo\" con il duo pianistico Schiavo-Marchegiani per Prospettive Music Festival a Matera",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQbTVGM2NwS0lBY05obFVDX190aHVtVEJKdEtVSktud2pGbzBRQnlrdTVRUzg1SUE2QVhURld2eGRvbFBBLWtIVDVOYmRnVFJiV21MU3huQVRCcDdiNGtlRnVvRHR3WjFnRmpXZHZQWWJwSlJrNGxkRmRKLVBhSmptcldKVmMtdkFDY0UyZnA4bllmQUpwb0NVakx0UkhMUXExTnlYajJnTC00U0dRZEdDbGEtZW5yWk8yZVEzTnFZS05kdVBPemtGdHh5amJlekxwMGhSRzlKNzVHWWtzVnVncGRlLUxualNuZkw2NHdxeTRGZzNpOExrREZRMGhMc3hzWDhoT1E2Z2FZT3FsVldmYg?oc=5",
-   "source": "SassiLive",
-   "sourceUrl": "https://www.sassilive.it",
-   "date": "2026-11-20T07:09:45.000Z",
-   "keyword": "duo pianistico",
-   "lang": "it"
   }
  ]
 }
