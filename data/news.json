@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:38:03.335Z",
+ "updated": "2026-12-29T07:20:13.729Z",
  "items": [
   {
    "title": "Beethoven - Septett in Es-Dur: op. 20 im TV Programm: 29.12. - 08:33 - Stingray Classica",
@@ -17,6 +17,15 @@
    "sourceUrl": "https://rp-online.de",
    "date": "2026-12-28T09:41:00.000Z",
    "keyword": "Klavier zu vier Händen",
+   "lang": "de"
+  },
+  {
+   "title": "Schostakowitsch - Concertino für zwei Klaviere im TV Programm: 14.01. - 13:50 - Stingray Classica",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeFBRc2p4MUVmOVp2Z2RMR0pyQXp6dmdJc0ZZektvWnJXTmdobkIybTN2elBGOVZFT1JFbkRVU2VwS05jSU1jYXNEeEZVRHlGbC1NUG93YjBhWERwOFdMQVQ5MW15cXp3QU9CeWhiNmhSSmxVTzhHYk5qUEVTYWhEZFRQbVBJb1c5TUZYQXJpbGtjQ2x0VmNlMUF3?oc=5",
+   "source": "HÖRZU",
+   "sourceUrl": "https://www.hoerzu.de",
+   "date": "2026-12-27T14:25:28.000Z",
+   "keyword": "zwei Klaviere",
    "lang": "de"
   },
   {
@@ -1341,15 +1350,6 @@
    "date": "2026-11-21T20:34:37.000Z",
    "keyword": "duo pianistico",
    "lang": "it"
-  },
-  {
-   "title": "LP Duo presents film and theatre music in Novi Sad",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT0hMVmRERmVZWGJsbVBmSGVjelFwbWNXanpVemZFSVBTbEFzV2ExbUNid3YzRVBvaUdZVUhZLXpST28xOHFaVUFhYjVlWmEwbDNxdExvaWZIaDFDajhQTEJXQkRuSTNJdkdHeG81OWVNWWprYU90TC1iT2UxNExDUnN5XzhzMFJQX3VmN0dXY1pveUVTaFV5bDNIMHRPT3phUnpPWUlYcjZxM195eFViUFd3VEpLTTQ?oc=5",
-   "source": "KarloBag.eu",
-   "sourceUrl": "https://karlobag.eu",
-   "date": "2026-11-21T14:49:49.000Z",
-   "keyword": "piano duo",
-   "lang": "en"
   }
  ]
 }
