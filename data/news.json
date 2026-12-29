@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:20:13.729Z",
+ "updated": "2026-12-29T20:06:20.846Z",
  "items": [
   {
    "title": "Beethoven - Septett in Es-Dur: op. 20 im TV Programm: 29.12. - 08:33 - Stingray Classica",
@@ -35,6 +35,15 @@
    "sourceUrl": "https://www.nordkurier.de",
    "date": "2026-12-27T12:54:00.000Z",
    "keyword": "Klavierduo",
+   "lang": "de"
+  },
+  {
+   "title": "Aichacher starten märchenhaft und vierhändig ins neue Jahr",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZnR3MExHMFNYY2dUOWdwTUhvSHlKMFlXYVFLVVU4VXBaOXpsQVJsdUxUOXM3Szl2MU1DNFY2eXY1NWcxUzRBMTRNMjkzUFJwTGZqeDFoRGlHWDNLN0RhMktkWXptVXJqbUJIdE5MYldRS194dkpOdDBVMjBETnRQMGRDZWtJU0pESnA3ZDdBcS1vOTBxSWlpeW8xeExFUnFDc0N6VFRhQnBadnFzNlpPOVBKWW9fa01DY3RfeE96WC1WdjRGWEVzcEx4SldHdw?oc=5",
+   "source": "Donaukurier",
+   "sourceUrl": "https://www.donaukurier.de",
+   "date": "2026-12-26T18:01:43.000Z",
+   "keyword": "Klavier zu vier Händen",
    "lang": "de"
   },
   {
@@ -1339,15 +1348,6 @@
    "source": "SassiLive",
    "sourceUrl": "https://www.sassilive.it",
    "date": "2026-11-22T21:08:15.000Z",
-   "keyword": "duo pianistico",
-   "lang": "it"
-  },
-  {
-   "title": "A Matera il concerto “VENT’ANNI IN DUO”, con Duo pianistico Schiavo-Marchegiani",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcHJ4SFl4eWd3R05FcEFnVWlsRXFWaG1WZHpKTW91dkV3dWgzeFRuRlBvVGM1UUx1NEM2VnNGUkNZWW9jamd5X1ZHdGRYN2xVbW1JamFXRjM2VEtVMDJZeG9LNHhselN5YmJlVWx2dlp0SE1xLTE0Y2hMU1AxNUxQSlgzbFdVVUkyRFNDR25Jd0FqZllIVGJHNlBUNHB6YVY1OWZwZXphRGlxUQ?oc=5",
-   "source": "Giornalemio.it",
-   "sourceUrl": "https://giornalemio.it",
-   "date": "2026-11-21T20:34:37.000Z",
    "keyword": "duo pianistico",
    "lang": "it"
   }
