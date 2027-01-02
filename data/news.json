@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:40:37.511Z",
+ "updated": "2027-01-02T18:31:17.189Z",
  "items": [
   {
    "title": "Schostakowitsch - Concertino für zwei Klaviere im TV Programm: 01.01. - 09:41 - Stingray Classica",
@@ -665,6 +665,15 @@
    "sourceUrl": "https://www.tele.at",
    "date": "2026-12-14T11:56:11.000Z",
    "keyword": "zwei Klaviere",
+   "lang": "de"
+  },
+  {
+   "title": "Kaja & Kleja Kasubaite",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tQVpDMnhtOFdSUUkxSzNyVUYyenpHYnNWbWtfQ3BkNUczS3k3Ul9QblAyb3o0ZFRFMFZ1NWFLLVhTTm9LUFFtXzVFV3pzYkhCa1FBZnFhd2swdTUzWlZkOWFLNnZmc0NJ?oc=5",
+   "source": "Heidelberg aktuell",
+   "sourceUrl": "https://heidelberg-aktuell.de",
+   "date": "2026-12-14T08:00:00.000Z",
+   "keyword": "Klavierduo",
    "lang": "de"
   },
   {
@@ -1339,15 +1348,6 @@
    "source": "Yahoo News UK",
    "sourceUrl": "https://uk.news.yahoo.com",
    "date": "2026-11-27T05:00:00.000Z",
-   "keyword": "piano duo",
-   "lang": "en"
-  },
-  {
-   "title": "The Kursaal in Bari hosts two concerts of the Mediterranean Piano Festival",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPajhmM25HMXZ0dXpwSzdobkVQdjNzZXpMZkYzY09EeGdIejZKbks1OTFBcDFxRE1oY0NzckQxM3l6VndUUV9qem9KbGhFNEpoZ20xcC0zbDR4SW9TcGZEdDQxWFk5Q0g4Uzd1Z056WEFzckhCbU5nbEdBX0hCcEVTU245dlU5WkZTOGtjckR3akVwekt5NldmMVNkbm0xb1hPQXRUbHA1VUI4a2tITk5TR2d3?oc=5",
-   "source": "Foro3D",
-   "sourceUrl": "https://foro3d.com",
-   "date": "2026-11-26T19:08:46.000Z",
    "keyword": "piano duo",
    "lang": "en"
   }
